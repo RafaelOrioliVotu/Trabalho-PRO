@@ -8,8 +8,8 @@ $email = $_POST['email'];
 $cemail = $_POST['cemail'];
 
 if ($csenha === $senha and $cemail === $email) {
-    $linha = date('d/m/Y H:i:s') . " LOGIN: " . $nome . " | " . $sobrenome . " | " . $senha . " | " . $csenha . " | " . $email . " | " . $cemail . PHP_EOL;
-    file_put_contents('../Dados.txt',$linha, FILE_APPEND);
+    $linhas = date('d/m/Y H:i:s') . " | " . " LOGIN " . " | " . $nome . " | " . $sobrenome . " | " . $senha . " | " . $csenha . " | " . $email . " | " . $cemail . PHP_EOL;
+    file_put_contents('../Dados.txt',$linhas, FILE_APPEND);
     header('Location: ../_HTML/CreatePerson.html');
     exit();
 }elseif ($csenha !== $senha and $cemail === $email){

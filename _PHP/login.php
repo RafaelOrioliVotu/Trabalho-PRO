@@ -8,7 +8,7 @@ $email = $_POST['email'];
 $cemail = $_POST['cemail'];
 
 if ($csenha === $senha and $cemail === $email) {
-    $linhas = date('d/m/Y H:i:s'). " | " . $nome . " | " . $sobrenome . " | " . $senha . " | " . $csenha . " | " . $email . " | " . $cemail;
+    $linhas =   
     file_put_contents('../Dados.txt',$linhas, FILE_APPEND);
     header('Location: ../_HTML/CreatePerson.html');
     exit();
